@@ -1,0 +1,28 @@
+{
+  "clubs": [
+    {
+      "id": "chess",
+      "university": "Example University",
+      "name": "Chess Club",
+      "category": "Games",
+      "about": "Casual games and a monthly tournament. All levels welcome.",
+      "color": "#5ac8fa",
+      "link": "https://example.edu/clubs/chess",
+      "contact": "chess@example.edu",
+      "meetings": [
+        {
+          "day": "Wed",
+          "start": "16:00",
+          "end": "18:00",
+          "room": "Student Centre"
+        },
+        {
+          "date": "2027-03-12",
+          "start": "10:00",
+          "end": "15:00",
+          "room": "Main Hall"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "timetables": [
+    {
+      "id": "udsm-bsc-cs-y1s2",
+      "university": "UDSM",
+      "course": "BSc Computer Science",
+      "label": "Year 1 · Semester 2",
+      "semester": {
+        "start": "2026-11-01",
+        "end": "2027-04-30"
+      },
+      "courses": [
+        {
+          "id": "cs101",
+          "name": "Introduction to Programming",
+          "code": "CS 101",
+          "lecturer": "Dr. A. Mwangi",
+          "room": "LT 1",
+          "color": "#0071e3",
+          "prep": "Bring laptop for practicals"
+        },
+        {
+          "id": "cs102",
+          "name": "Discrete Mathematics",
+          "code": "CS 102",
+          "lecturer": "Prof. B. Juma",
+          "room": "Room 12",
+          "color": "#34c759"
+        },
+        {
+          "id": "cs103",
+          "name": "Computer Architecture",
+          "code": "CS 103",
+          "lecturer": "Dr. C. Nyerere",
+          "room": "LT 3",
+          "color": "#ff9500"
+        },
+        {
+          "id": "cs104",
+          "name": "Data Structures",
+          "code": "CS 104",
+          "lecturer": "Prof. D. Kimaro",
+          "room": "Lab 2",
+          "color": "#af52de"
+        },
+        {
+          "id": "cs105",
+          "name": "Operating Systems",
+          "code": "CS 105",
+          "lecturer": "Dr. E. Mushi",
+          "room": "Room 15",
+          "color": "#ff2d55"
+        },
+        {
+          "id": "cs106",
+          "name": "Database Systems",
+          "code": "CS 106",
+          "lecturer": "Prof. F. Lema",
+          "room": "LT 4",
+          "color": "#5856d6"
+        },
+        {
+          "id": "cs107",
+          "name": "Web Development",
+          "code": "CS 107",
+          "lecturer": "Dr. G. Sanga",
+          "room": "Lab 1",
+          "color": "#00c7be"
+        },
+        {
+          "id": "cs108",
+          "name": "Software Engineering Principles",
+          "code": "CS 108",
+          "lecturer": "Prof. H. Mrema",
+          "room": "Room 20",
+          "color": "#ffcc00"
+        },
+        {
+          "id": "cs109",
+          "name": "Computer Networks",
+          "code": "CS 109",
+          "lecturer": "Dr. I. Mwakyusa",
+          "room": "LT 5",
+          "color": "#ff3b30"
+        },
+        {
+          "id": "cs110",
+          "name": "Object Oriented Programming",
+          "code": "CS 110",
+          "lecturer": "Prof. J. Kileo",
+          "room": "Lab 3",
+          "color": "#64d2ff"
+        }
+      ],
+      "classes": [
+        { "course": "cs101", "day": "Mon", "start": "08:00", "end": "10:00" },
+        { "course": "cs102", "day": "Mon", "start": "10:30", "end": "12:30" },
+        { "course": "cs103", "day": "Tue", "start": "08:00", "end": "10:00" },
+        { "course": "cs104", "day": "Tue", "start": "11:00", "end": "13:00" },
+        { "course": "cs105", "day": "Wed", "start": "09:00", "end": "11:00" },
+        { "course": "cs106", "day": "Wed", "start": "13:00", "end": "15:00" },
+        { "course": "cs107", "day": "Thu", "start": "08:00", "end": "10:00" },
+        { "course": "cs108", "day": "Thu", "start": "14:00", "end": "16:00" },
+        { "course": "cs109", "day": "Fri", "start": "09:00", "end": "11:00" },
+        { "course": "cs110", "day": "Fri", "start": "13:00", "end": "15:00" },
+        {
+          "course": "cs101",
+          "day": "Sat",
+          "start": "08:00",
+          "end": "10:00",
+          "room": "Lab 2"
+        },
+        { "course": "cs103", "day": "Sat", "start": "10:30", "end": "12:30" },
+        { "course": "cs107", "day": "Sun", "start": "09:00", "end": "11:00" },
+        { "course": "cs109", "day": "Sun", "start": "14:00", "end": "16:00" }
+      ]
+    },
+    {
+      "id": "udom-bsc-it-y1s2",
+      "university": "UDOM",
+      "course": "BSc Information Technology",
+      "label": "Year 1 · Semester 2",
+      "semester": {
+        "start": "2026-11-01",
+        "end": "2027-04-30"
+      },
+      "courses": [
+        {
+          "id": "it201",
+          "name": "Fundamentals of Computing",
+          "code": "IT 201",
+          "lecturer": "Dr. I. Chuma",
+          "room": "Hall A",
+          "color": "#0071e3",
+          "prep": "Read chapter 1-3 before lecture"
+        },
+        {
+          "id": "it202",
+          "name": "Network Fundamentals",
+          "code": "IT 202",
+          "lecturer": "Prof. J. Kileo",
+          "room": "Room 5",
+          "color": "#34c759"
+        },
+        {
+          "id": "it203",
+          "name": "Programming with Python",
+          "code": "IT 203",
+          "lecturer": "Dr. K. Msuya",
+          "room": "Lab 3",
+          "color": "#ff9500"
+        },
+        {
+          "id": "it204",
+          "name": "Systems Analysis & Design",
+          "code": "IT 204",
+          "lecturer": "Prof. L. Mwakasege",
+          "room": "LT 2",
+          "color": "#af52de"
+        },
+        {
+          "id": "it205",
+          "name": "Cybersecurity Basics",
+          "code": "IT 205",
+          "lecturer": "Dr. M. Ndunguru",
+          "room": "Room 8",
+          "color": "#ff2d55"
+        },
+        {
+          "id": "it206",
+          "name": "Database Management",
+          "code": "IT 206",
+          "lecturer": "Prof. N. Temba",
+          "room": "Lab 1",
+          "color": "#5856d6"
+        },
+        {
+          "id": "it207",
+          "name": "Human-Computer Interaction",
+          "code": "IT 207",
+          "lecturer": "Dr. O. Lyimo",
+          "room": "Room 10",
+          "color": "#00c7be"
+        },
+        {
+          "id": "it208",
+          "name": "IT Project Management",
+          "code": "IT 208",
+          "lecturer": "Prof. P. Mrosso",
+          "room": "Hall B",
+          "color": "#ffcc00"
+        },
+        {
+          "id": "it209",
+          "name": "Cloud Computing Intro",
+          "code": "IT 209",
+          "lecturer": "Dr. Q. Mbwambo",
+          "room": "LT 3",
+          "color": "#ff3b30"
+        },
+        {
+          "id": "it210",
+          "name": "Mobile App Development",
+          "code": "IT 210",
+          "lecturer": "Prof. R. Kisanga",
+          "room": "Lab 4",
+          "color": "#64d2ff"
+        }
+      ],
+      "classes": [
+        { "course": "it201", "day": "Mon", "start": "08:00", "end": "10:00" },
+        { "course": "it202", "day": "Mon", "start": "11:00", "end": "13:00" },
+        { "course": "it203", "day": "Tue", "start": "09:00", "end": "11:00" },
+        { "course": "it204", "day": "Tue", "start": "14:00", "end": "16:00" },
+        { "course": "it205", "day": "Wed", "start": "08:00", "end": "10:00" },
+        { "course": "it206", "day": "Wed", "start": "10:30", "end": "12:30" },
+        { "course": "it207", "day": "Thu", "start": "09:00", "end": "11:00" },
+        { "course": "it208", "day": "Thu", "start": "13:00", "end": "15:00" },
+        { "course": "it209", "day": "Fri", "start": "08:00", "end": "10:00" },
+        { "course": "it210", "day": "Fri", "start": "11:00", "end": "13:00" },
+        {
+          "course": "it201",
+          "day": "Sat",
+          "start": "09:00",
+          "end": "11:00",
+          "room": "Lab 3"
+        },
+        { "course": "it203", "day": "Sat", "start": "13:00", "end": "15:00" },
+        { "course": "it207", "day": "Sun", "start": "08:00", "end": "10:00" },
+        { "course": "it209", "day": "Sun", "start": "11:00", "end": "13:00" }
+      ]
+    },
+    {
+      "id": "must-bsc-eng-y1s2",
+      "university": "MUST",
+      "course": "BSc Computer Engineering",
+      "label": "Year 1 · Semester 2",
+      "semester": {
+        "start": "2026-11-01",
+        "end": "2027-04-30"
+      },
+      "courses": [
+        {
+          "id": "ce301",
+          "name": "Engineering Mathematics II",
+          "code": "CE 301",
+          "lecturer": "Dr. Q. Mbwambo",
+          "room": "LT A",
+          "color": "#0071e3",
+          "prep": "Calculator required"
+        },
+        {
+          "id": "ce302",
+          "name": "Digital Logic Design",
+          "code": "CE 302",
+          "lecturer": "Prof. R. Kisanga",
+          "room": "Room 3",
+          "color": "#34c759"
+        },
+        {
+          "id": "ce303",
+          "name": "Circuit Theory",
+          "code": "CE 303",
+          "lecturer": "Dr. S. Mwakiluma",
+          "room": "Lab E",
+          "color": "#ff9500"
+        },
+        {
+          "id": "ce304",
+          "name": "Programming for Engineers",
+          "code": "CE 304",
+          "lecturer": "Prof. T. Nchimbi",
+          "room": "Lab F",
+          "color": "#af52de"
+        },
+        {
+          "id": "ce305",
+          "name": "Materials Science",
+          "code": "CE 305",
+          "lecturer": "Dr. U. Kajuna",
+          "room": "Room 7",
+          "color": "#ff2d55"
+        },
+        {
+          "id": "ce306",
+          "name": "Thermodynamics",
+          "code": "CE 306",
+          "lecturer": "Prof. V. Mwakyusa",
+          "room": "LT B",
+          "color": "#5856d6"
+        },
+        {
+          "id": "ce307",
+          "name": "Engineering Drawing",
+          "code": "CE 307",
+          "lecturer": "Dr. W. Mhando",
+          "room": "Drawing Hall",
+          "color": "#00c7be"
+        },
+        {
+          "id": "ce308",
+          "name": "Introduction to Embedded Systems",
+          "code": "CE 308",
+          "lecturer": "Prof. X. Mwaiselage",
+          "room": "Lab G",
+          "color": "#ffcc00"
+        },
+        {
+          "id": "ce309",
+          "name": "Control Systems",
+          "code": "CE 309",
+          "lecturer": "Dr. Y. Mwaipopo",
+          "room": "LT C",
+          "color": "#ff3b30"
+        },
+        {
+          "id": "ce310",
+          "name": "Microprocessors",
+          "code": "CE 310",
+          "lecturer": "Prof. Z. Mushi",
+          "room": "Lab H",
+          "color": "#64d2ff"
+        }
+      ],
+      "classes": [
+        { "course": "ce301", "day": "Mon", "start": "08:00", "end": "10:00" },
+        { "course": "ce302", "day": "Mon", "start": "10:30", "end": "12:30" },
+        { "course": "ce303", "day": "Tue", "start": "08:00", "end": "10:00" },
+        { "course": "ce304", "day": "Tue", "start": "11:00", "end": "13:00" },
+        { "course": "ce305", "day": "Wed", "start": "09:00", "end": "11:00" },
+        { "course": "ce306", "day": "Wed", "start": "13:00", "end": "15:00" },
+        { "course": "ce307", "day": "Thu", "start": "08:00", "end": "10:00" },
+        { "course": "ce308", "day": "Thu", "start": "14:00", "end": "16:00" },
+        { "course": "ce309", "day": "Fri", "start": "09:00", "end": "11:00" },
+        { "course": "ce310", "day": "Fri", "start": "13:00", "end": "15:00" },
+        { "course": "ce301", "day": "Sat", "start": "08:00", "end": "10:00" },
+        {
+          "course": "ce303",
+          "day": "Sat",
+          "start": "10:30",
+          "end": "12:30",
+          "room": "Lab E"
+        },
+        { "course": "ce307", "day": "Sun", "start": "09:00", "end": "11:00" },
+        { "course": "ce309", "day": "Sun", "start": "14:00", "end": "16:00" }
+      ]
+    }
+  ]
+}

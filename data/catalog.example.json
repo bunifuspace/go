@@ -1,0 +1,47 @@
+{
+  "timetables": [
+    {
+      "id": "example-uni-bsc-example-y1s2",
+      "university": "Example University",
+      "course": "BSc Example Studies",
+      "label": "Year 1 · Semester 2",
+      "semester": { "start": "2027-01-18", "end": "2027-05-21" },
+      "courses": [
+        {
+          "id": "ex101",
+          "name": "Introduction to Examples",
+          "code": "EX 101",
+          "lecturer": "Dr. A. Lecturer",
+          "room": "LT 1",
+          "color": "#0071e3",
+          "prep": "Bring your laptop to practicals."
+        },
+        {
+          "id": "ex102",
+          "name": "Sample Methods",
+          "code": "EX 102",
+          "lecturer": "Prof. B. Teacher",
+          "room": "Room 12"
+        }
+      ],
+      "classes": [
+        { "course": "ex101", "day": "Mon", "start": "09:00", "end": "11:00" },
+        {
+          "course": "ex101",
+          "day": "Thu",
+          "start": "14:00",
+          "end": "16:00",
+          "room": "Lab 2"
+        },
+        { "course": "ex102", "day": "Wed", "start": "10:00", "end": "12:00" },
+        {
+          "course": "ex102",
+          "date": "2027-03-05",
+          "start": "09:00",
+          "end": "10:00",
+          "room": "Hall A"
+        }
+      ]
+    }
+  ]
+}

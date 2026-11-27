@@ -1,0 +1,680 @@
+{
+  "clubs": [
+    {
+      "id": "udsm-chess",
+      "university": "UDSM",
+      "name": "Chess Club",
+      "category": "Games",
+      "about": "Chess practice, strategy workshops, friendly matches, and inter-university tournaments.",
+      "color": "#5ac8fa",
+      "link": "https://udsm.ac.tz/clubs/chess",
+      "contact": "chess@udsm.ac.tz",
+      "meetings": [
+        {
+          "day": "Mon",
+          "start": "19:00",
+          "end": "21:00",
+          "room": "Student Centre"
+        },
+        {
+          "day": "Thu",
+          "start": "19:30",
+          "end": "21:30",
+          "room": "Library Hall"
+        }
+      ]
+    },
+    {
+      "id": "udsm-debate",
+      "university": "UDSM",
+      "name": "Debate and Public Speaking Society",
+      "category": "Academic",
+      "about": "Developing critical thinking, public speaking, argumentation, and leadership through debates and competitions.",
+      "color": "#ff9500",
+      "link": "https://udsm.ac.tz/clubs/debate",
+      "contact": "debate@udsm.ac.tz",
+      "meetings": [
+        { "day": "Tue", "start": "18:30", "end": "20:30", "room": "LT 2" },
+        {
+          "day": "Fri",
+          "start": "19:00",
+          "end": "21:00",
+          "room": "Conference Room"
+        }
+      ]
+    },
+    {
+      "id": "udsm-coding",
+      "university": "UDSM",
+      "name": "Software Development Club",
+      "category": "Technology",
+      "about": "Building software applications, collaborating on open-source projects, and organizing coding competitions.",
+      "color": "#34c759",
+      "link": "https://udsm.ac.tz/clubs/coding",
+      "contact": "coding@udsm.ac.tz",
+      "meetings": [
+        {
+          "day": "Wed",
+          "start": "19:00",
+          "end": "22:00",
+          "room": "Computer Lab 1"
+        },
+        {
+          "day": "Sat",
+          "start": "18:00",
+          "end": "22:00",
+          "room": "Innovation Hub"
+        }
+      ]
+    },
+    {
+      "id": "udsm-cybersecurity",
+      "university": "UDSM",
+      "name": "Cybersecurity Club",
+      "category": "Technology",
+      "about": "Learning ethical hacking, network security, digital forensics, secure coding, and responsible cybersecurity practices through authorized labs and competitions.",
+      "color": "#ff2d55",
+      "link": "https://udsm.ac.tz/clubs/cybersecurity",
+      "contact": "cybersecurity@udsm.ac.tz",
+      "meetings": [
+        {
+          "day": "Mon",
+          "start": "18:30",
+          "end": "20:30",
+          "room": "Computer Lab 2"
+        },
+        {
+          "day": "Sat",
+          "start": "14:00",
+          "end": "17:00",
+          "room": "Technology Hub"
+        }
+      ]
+    },
+    {
+      "id": "udsm-ai",
+      "university": "UDSM",
+      "name": "Artificial Intelligence and Machine Learning Club",
+      "category": "Technology",
+      "about": "Exploring machine learning, neural networks, computer vision, natural language processing, and practical AI research.",
+      "color": "#af52de",
+      "link": "https://udsm.ac.tz/clubs/ai",
+      "contact": "ai@udsm.ac.tz",
+      "meetings": [
+        {
+          "day": "Tue",
+          "start": "19:00",
+          "end": "21:00",
+          "room": "Computer Lab 3"
+        },
+        {
+          "day": "Sat",
+          "start": "15:00",
+          "end": "18:00",
+          "room": "Innovation Hub"
+        }
+      ]
+    },
+    {
+      "id": "udsm-robotics",
+      "university": "UDSM",
+      "name": "Robotics and Automation Club",
+      "category": "Technology",
+      "about": "Designing intelligent machines, developing embedded systems, and building practical robotics projects.",
+      "color": "#00c7be",
+      "link": "https://udsm.ac.tz/clubs/robotics",
+      "contact": "robotics@udsm.ac.tz",
+      "meetings": [
+        {
+          "day": "Wed",
+          "start": "18:00",
+          "end": "21:00",
+          "room": "Engineering Lab"
+        },
+        {
+          "day": "Sat",
+          "start": "14:00",
+          "end": "18:00",
+          "room": "Innovation Hub"
+        }
+      ]
+    },
+    {
+      "id": "udsm-mathematics",
+      "university": "UDSM",
+      "name": "Mathematics and Applied Sciences Society",
+      "category": "Academic",
+      "about": "Mathematical problem-solving, scientific discussions, applied mathematics, and preparation for academic competitions.",
+      "color": "#007aff",
+      "link": "https://udsm.ac.tz/clubs/mathematics",
+      "contact": "maths@udsm.ac.tz",
+      "meetings": [
+        {
+          "day": "Mon",
+          "start": "18:00",
+          "end": "20:00",
+          "room": "Science Block"
+        },
+        {
+          "day": "Thu",
+          "start": "18:00",
+          "end": "20:00",
+          "room": "Mathematics Lecture Room"
+        }
+      ]
+    },
+    {
+      "id": "udsm-research",
+      "university": "UDSM",
+      "name": "Research and Innovation Society",
+      "category": "Academic",
+      "about": "Promoting undergraduate research, scientific writing, research collaboration, and innovative solutions to local challenges.",
+      "color": "#5856d6",
+      "link": "https://udsm.ac.tz/clubs/research",
+      "contact": "research@udsm.ac.tz",
+      "meetings": [
+        {
+          "day": "Wed",
+          "start": "18:00",
+          "end": "20:00",
+          "room": "Research Centre"
+        },
+        {
+          "day": "Fri",
+          "start": "18:00",
+          "end": "20:00",
+          "room": "Seminar Room"
+        }
+      ]
+    },
+    {
+      "id": "udsm-entrepreneurship",
+      "university": "UDSM",
+      "name": "Entrepreneurship and Business Innovation Club",
+      "category": "Professional",
+      "about": "Developing business ideas, learning entrepreneurship, exploring startup opportunities, and connecting students with mentors.",
+      "color": "#ffcc00",
+      "link": "https://udsm.ac.tz/clubs/entrepreneurship",
+      "contact": "entrepreneurship@udsm.ac.tz",
+      "meetings": [
+        {
+          "day": "Tue",
+          "start": "18:00",
+          "end": "20:00",
+          "room": "Business School"
+        },
+        {
+          "day": "Sat",
+          "start": "15:00",
+          "end": "17:00",
+          "room": "Innovation Hub"
+        }
+      ]
+    },
+    {
+      "id": "udsm-environment",
+      "university": "UDSM",
+      "name": "Environmental Conservation Club",
+      "category": "Community",
+      "about": "Environmental awareness, campus conservation, waste management, tree planting, and climate action initiatives.",
+      "color": "#30d158",
+      "link": "https://udsm.ac.tz/clubs/environment",
+      "contact": "environment@udsm.ac.tz",
+      "meetings": [
+        {
+          "day": "Thu",
+          "start": "18:00",
+          "end": "20:00",
+          "room": "Green Centre"
+        },
+        {
+          "day": "Sun",
+          "start": "09:00",
+          "end": "12:00",
+          "room": "Campus Grounds"
+        }
+      ]
+    },
+    {
+      "id": "udom-chess",
+      "university": "UDOM",
+      "name": "Chess Club",
+      "category": "Games",
+      "about": "Chess practice, strategic thinking, friendly competitions, and inter-university tournaments.",
+      "color": "#5ac8fa",
+      "link": "https://udom.ac.tz/clubs/chess",
+      "contact": "chess@udom.ac.tz",
+      "meetings": [
+        {
+          "day": "Mon",
+          "start": "18:30",
+          "end": "20:30",
+          "room": "Student Lounge"
+        },
+        { "day": "Wed", "start": "19:00", "end": "21:00", "room": "Room 12" }
+      ]
+    },
+    {
+      "id": "udom-drama",
+      "university": "UDOM",
+      "name": "Drama and Theatre Club",
+      "category": "Arts",
+      "about": "Stage performances, creative writing, acting workshops, and cultural productions.",
+      "color": "#af52de",
+      "link": "https://udom.ac.tz/clubs/drama",
+      "contact": "drama@udom.ac.tz",
+      "meetings": [
+        {
+          "day": "Tue",
+          "start": "19:00",
+          "end": "21:30",
+          "room": "Theatre Hall"
+        },
+        { "day": "Fri", "start": "18:30", "end": "21:00", "room": "Open Stage" }
+      ]
+    },
+    {
+      "id": "udom-environment",
+      "university": "UDOM",
+      "name": "Environmental Conservation Club",
+      "category": "Community",
+      "about": "Organizing environmental awareness campaigns, conservation projects, clean-up activities, and tree planting initiatives.",
+      "color": "#00c7be",
+      "link": "https://udom.ac.tz/clubs/environment",
+      "contact": "environment@udom.ac.tz",
+      "meetings": [
+        {
+          "day": "Thu",
+          "start": "18:00",
+          "end": "20:00",
+          "room": "Green Room"
+        },
+        {
+          "day": "Sun",
+          "start": "09:00",
+          "end": "12:00",
+          "room": "Student Centre"
+        }
+      ]
+    },
+    {
+      "id": "udom-cybersecurity",
+      "university": "UDOM",
+      "name": "Cybersecurity Club",
+      "category": "Technology",
+      "about": "Exploring ethical hacking, cybersecurity fundamentals, digital forensics, network defense, and secure software development through authorized practical exercises.",
+      "color": "#ff2d55",
+      "link": "https://udom.ac.tz/clubs/cybersecurity",
+      "contact": "cybersecurity@udom.ac.tz",
+      "meetings": [
+        {
+          "day": "Tue",
+          "start": "18:30",
+          "end": "20:30",
+          "room": "Computer Lab 1"
+        },
+        {
+          "day": "Sat",
+          "start": "14:00",
+          "end": "17:00",
+          "room": "Technology Centre"
+        }
+      ]
+    },
+    {
+      "id": "udom-software",
+      "university": "UDOM",
+      "name": "Software Engineering Club",
+      "category": "Technology",
+      "about": "Developing software projects, practicing programming, learning software architecture, and collaborating on open-source applications.",
+      "color": "#34c759",
+      "link": "https://udom.ac.tz/clubs/software",
+      "contact": "software@udom.ac.tz",
+      "meetings": [
+        {
+          "day": "Wed",
+          "start": "18:00",
+          "end": "21:00",
+          "room": "Computer Lab 2"
+        },
+        {
+          "day": "Sat",
+          "start": "14:00",
+          "end": "18:00",
+          "room": "Innovation Hub"
+        }
+      ]
+    },
+    {
+      "id": "udom-ai",
+      "university": "UDOM",
+      "name": "Artificial Intelligence and Machine Learning Club",
+      "category": "Technology",
+      "about": "Learning AI, machine learning, deep learning, data science, and intelligent systems through collaborative projects.",
+      "color": "#5856d6",
+      "link": "https://udom.ac.tz/clubs/ai",
+      "contact": "ai@udom.ac.tz",
+      "meetings": [
+        {
+          "day": "Thu",
+          "start": "18:00",
+          "end": "20:00",
+          "room": "Computer Lab 3"
+        },
+        {
+          "day": "Sat",
+          "start": "15:00",
+          "end": "18:00",
+          "room": "Innovation Hub"
+        }
+      ]
+    },
+    {
+      "id": "udom-mathematics",
+      "university": "UDOM",
+      "name": "Mathematics and Computational Science Club",
+      "category": "Academic",
+      "about": "Exploring advanced mathematics, computational methods, mathematical modeling, and problem-solving competitions.",
+      "color": "#007aff",
+      "link": "https://udom.ac.tz/clubs/mathematics",
+      "contact": "maths@udom.ac.tz",
+      "meetings": [
+        {
+          "day": "Mon",
+          "start": "18:00",
+          "end": "20:00",
+          "room": "Mathematics Block"
+        },
+        {
+          "day": "Fri",
+          "start": "18:00",
+          "end": "20:00",
+          "room": "Science Lecture Room"
+        }
+      ]
+    },
+    {
+      "id": "udom-robotics",
+      "university": "UDOM",
+      "name": "Robotics and Embedded Systems Club",
+      "category": "Technology",
+      "about": "Building robots, developing embedded applications, exploring electronics, and creating practical engineering solutions.",
+      "color": "#ff9500",
+      "link": "https://udom.ac.tz/clubs/robotics",
+      "contact": "robotics@udom.ac.tz",
+      "meetings": [
+        {
+          "day": "Wed",
+          "start": "18:00",
+          "end": "21:00",
+          "room": "Engineering Lab"
+        },
+        {
+          "day": "Sat",
+          "start": "14:00",
+          "end": "18:00",
+          "room": "Innovation Hub"
+        }
+      ]
+    },
+    {
+      "id": "udom-entrepreneurship",
+      "university": "UDOM",
+      "name": "Entrepreneurship and Innovation Club",
+      "category": "Professional",
+      "about": "Encouraging entrepreneurship, startup development, business planning, innovation, and student-led ventures.",
+      "color": "#ffcc00",
+      "link": "https://udom.ac.tz/clubs/entrepreneurship",
+      "contact": "entrepreneurship@udom.ac.tz",
+      "meetings": [
+        {
+          "day": "Tue",
+          "start": "18:00",
+          "end": "20:00",
+          "room": "Business Centre"
+        },
+        {
+          "day": "Sat",
+          "start": "15:00",
+          "end": "17:00",
+          "room": "Innovation Hub"
+        }
+      ]
+    },
+    {
+      "id": "udom-research",
+      "university": "UDOM",
+      "name": "Research and Scientific Innovation Club",
+      "category": "Academic",
+      "about": "Supporting undergraduate research, scientific communication, collaborative investigations, and innovative solutions to community challenges.",
+      "color": "#5856d6",
+      "link": "https://udom.ac.tz/clubs/research",
+      "contact": "research@udom.ac.tz",
+      "meetings": [
+        {
+          "day": "Wed",
+          "start": "18:00",
+          "end": "20:00",
+          "room": "Research Centre"
+        },
+        {
+          "day": "Fri",
+          "start": "18:00",
+          "end": "20:00",
+          "room": "Seminar Room"
+        }
+      ]
+    },
+    {
+      "id": "must-chess",
+      "university": "MUST",
+      "name": "Chess Club",
+      "category": "Games",
+      "about": "Chess practice, strategy workshops, friendly matches, and inter-faculty competitions.",
+      "color": "#5ac8fa",
+      "link": "https://must.ac.tz/clubs/chess",
+      "contact": "chess@must.ac.tz",
+      "meetings": [
+        {
+          "day": "Mon",
+          "start": "19:00",
+          "end": "21:00",
+          "room": "Recreation Centre"
+        },
+        { "day": "Thu", "start": "19:30", "end": "21:30", "room": "Hall C" }
+      ]
+    },
+    {
+      "id": "must-robotics",
+      "university": "MUST",
+      "name": "Robotics and Automation Club",
+      "category": "Technology",
+      "about": "Developing robotics projects, automation systems, embedded applications, and engineering prototypes.",
+      "color": "#ff2d55",
+      "link": "https://must.ac.tz/clubs/robotics",
+      "contact": "robotics@must.ac.tz",
+      "meetings": [
+        {
+          "day": "Tue",
+          "start": "18:30",
+          "end": "21:30",
+          "room": "Engineering Lab 2"
+        },
+        {
+          "day": "Sat",
+          "start": "19:00",
+          "end": "22:00",
+          "room": "Innovation Lab"
+        }
+      ]
+    },
+    {
+      "id": "must-music",
+      "university": "MUST",
+      "name": "Music and Performing Arts Club",
+      "category": "Arts",
+      "about": "Music production, instrumental practice, live performances, and creative collaboration.",
+      "color": "#ffcc00",
+      "link": "https://must.ac.tz/clubs/music",
+      "contact": "music@must.ac.tz",
+      "meetings": [
+        {
+          "day": "Wed",
+          "start": "19:00",
+          "end": "21:30",
+          "room": "Music Room"
+        },
+        {
+          "day": "Fri",
+          "start": "18:00",
+          "end": "22:00",
+          "room": "Amphitheatre"
+        }
+      ]
+    },
+    {
+      "id": "must-cybersecurity",
+      "university": "MUST",
+      "name": "Cybersecurity and Digital Forensics Club",
+      "category": "Technology",
+      "about": "Learning network security, ethical hacking, digital forensics, secure systems, and cybersecurity defense through authorized practical exercises.",
+      "color": "#ff2d55",
+      "link": "https://must.ac.tz/clubs/cybersecurity",
+      "contact": "cybersecurity@must.ac.tz",
+      "meetings": [
+        {
+          "day": "Tue",
+          "start": "18:30",
+          "end": "20:30",
+          "room": "Computer Lab 1"
+        },
+        {
+          "day": "Sat",
+          "start": "14:00",
+          "end": "17:00",
+          "room": "Technology Centre"
+        }
+      ]
+    },
+    {
+      "id": "must-software",
+      "university": "MUST",
+      "name": "Software Development Club",
+      "category": "Technology",
+      "about": "Building software applications, practicing programming, developing open-source projects, and organizing hackathons.",
+      "color": "#34c759",
+      "link": "https://must.ac.tz/clubs/software",
+      "contact": "software@must.ac.tz",
+      "meetings": [
+        {
+          "day": "Wed",
+          "start": "18:00",
+          "end": "21:00",
+          "room": "Computer Lab 2"
+        },
+        {
+          "day": "Sat",
+          "start": "14:00",
+          "end": "18:00",
+          "room": "Innovation Lab"
+        }
+      ]
+    },
+    {
+      "id": "must-ai",
+      "university": "MUST",
+      "name": "Artificial Intelligence and Data Science Club",
+      "category": "Technology",
+      "about": "Exploring machine learning, data analysis, computer vision, and intelligent engineering applications.",
+      "color": "#5856d6",
+      "link": "https://must.ac.tz/clubs/ai",
+      "contact": "ai@must.ac.tz",
+      "meetings": [
+        {
+          "day": "Thu",
+          "start": "18:00",
+          "end": "20:00",
+          "room": "Computer Lab 3"
+        },
+        {
+          "day": "Sat",
+          "start": "15:00",
+          "end": "18:00",
+          "room": "Innovation Lab"
+        }
+      ]
+    },
+    {
+      "id": "must-mathematics",
+      "university": "MUST",
+      "name": "Mathematics and Engineering Science Club",
+      "category": "Academic",
+      "about": "Mathematical modeling, engineering mathematics, scientific problem-solving, and academic competitions.",
+      "color": "#007aff",
+      "link": "https://must.ac.tz/clubs/mathematics",
+      "contact": "maths@must.ac.tz",
+      "meetings": [
+        {
+          "day": "Mon",
+          "start": "18:00",
+          "end": "20:00",
+          "room": "Engineering Block"
+        },
+        {
+          "day": "Fri",
+          "start": "18:00",
+          "end": "20:00",
+          "room": "Science Lecture Room"
+        }
+      ]
+    },
+    {
+      "id": "must-entrepreneurship",
+      "university": "MUST",
+      "name": "Engineering Entrepreneurship Club",
+      "category": "Professional",
+      "about": "Turning engineering ideas into viable products, exploring business opportunities, and developing entrepreneurial skills.",
+      "color": "#ff9500",
+      "link": "https://must.ac.tz/clubs/entrepreneurship",
+      "contact": "entrepreneurship@must.ac.tz",
+      "meetings": [
+        {
+          "day": "Tue",
+          "start": "18:00",
+          "end": "20:00",
+          "room": "Business Centre"
+        },
+        {
+          "day": "Sat",
+          "start": "15:00",
+          "end": "17:00",
+          "room": "Innovation Lab"
+        }
+      ]
+    },
+    {
+      "id": "must-environment",
+      "university": "MUST",
+      "name": "Environmental Sustainability Club",
+      "category": "Community",
+      "about": "Promoting environmental conservation, sustainable engineering, renewable energy awareness, and campus sustainability initiatives.",
+      "color": "#30d158",
+      "link": "https://must.ac.tz/clubs/environment",
+      "contact": "environment@must.ac.tz",
+      "meetings": [
+        {
+          "day": "Thu",
+          "start": "18:00",
+          "end": "20:00",
+          "room": "Green Centre"
+        },
+        {
+          "day": "Sun",
+          "start": "09:00",
+          "end": "12:00",
+          "room": "Campus Grounds"
+        }
+      ]
+    }
+  ]
+}
