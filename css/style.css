@@ -1087,3 +1087,11 @@ button.c2 {
     padding-left: 0;
   }
 }
+
+.installed {
+  background: #e5e5e5 !important;
+  color: #888 !important;
+  opacity: 0.7;
+  cursor: not-allowed;
+  pointer-events: none;
+}

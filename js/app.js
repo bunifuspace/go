@@ -114,26 +114,57 @@ const go = (t) => {
 
 let deferredInstallPrompt = null;
 
+const installBtn = document.getElementById("installBtn");
+
+function updateInstallButton(installed) {
+  if (!installBtn) return;
+
+  if (installed) {
+    installBtn.textContent = "Installed";
+    installBtn.disabled = true;
+    installBtn.classList.add("installed");
+  } else {
+    installBtn.textContent = "Install GoTime";
+    installBtn.disabled = false;
+    installBtn.classList.remove("installed");
+  }
+}
+
+// Detect existing installation
+function checkInstallation() {
+  const isInstalled =
+    window.matchMedia("(display-mode: standalone)").matches ||
+    window.navigator.standalone === true;
+
+  if (isInstalled) {
+    updateInstallButton(true);
+  }
+}
+
 window.addEventListener("beforeinstallprompt", (event) => {
   event.preventDefault();
   deferredInstallPrompt = event;
 });
 
 async function installGoTime() {
-  if (deferredInstallPrompt) {
-    deferredInstallPrompt.prompt();
+  if (!deferredInstallPrompt) return;
 
-    const result = await deferredInstallPrompt.userChoice;
+  deferredInstallPrompt.prompt();
 
-    if (result.outcome === "accepted") {
-      console.log("GoTime installed successfully");
-    }
+  const result = await deferredInstallPrompt.userChoice;
 
-    deferredInstallPrompt = null;
-  } else {
-    alert("GoTime installation is not available in this browser.");
+  if (result.outcome === "accepted") {
+    updateInstallButton(true);
   }
+
+  deferredInstallPrompt = null;
 }
+
+window.addEventListener("appinstalled", () => {
+  updateInstallButton(true);
+});
+
+checkInstallation();
 
 // Detail sheet: a few facts, then grouped actions (destructive ones last, in their own group).
 function sheet({ title, sub, rows = [], actions = [], note }) {
@@ -865,7 +896,7 @@ function viewSettings() {
     ...section(
       null,
       group(
-        cell("Install Offline", {
+        cell("Install GoTime", {
           cls: "act center",
           onclick: () => {
             installGoTime();
