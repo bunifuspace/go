@@ -112,6 +112,29 @@ const go = (t) => {
   view.focus({ preventScroll: true });
 };
 
+let deferredInstallPrompt = null;
+
+window.addEventListener("beforeinstallprompt", (event) => {
+  event.preventDefault();
+  deferredInstallPrompt = event;
+});
+
+async function installGoTime() {
+  if (deferredInstallPrompt) {
+    deferredInstallPrompt.prompt();
+
+    const result = await deferredInstallPrompt.userChoice;
+
+    if (result.outcome === "accepted") {
+      console.log("GoTime installed successfully");
+    }
+
+    deferredInstallPrompt = null;
+  } else {
+    alert("GoTime installation is not available in this browser.");
+  }
+}
+
 // Detail sheet: a few facts, then grouped actions (destructive ones last, in their own group).
 function sheet({ title, sub, rows = [], actions = [], note }) {
   const r = rows.filter(Boolean);
@@ -854,9 +877,20 @@ function viewSettings() {
       null,
       group(
         cell("About", {
-          cls: "center",
+          cls: "act center",
           onclick: () => {
             window.open("./about", "_blank", "noopener,noreferrer");
+          },
+        }),
+      ),
+    ),
+    ...section(
+      null,
+      group(
+        cell("Install Offline", {
+          cls: "center",
+          onclick: () => {
+            installGoTime();
           },
         }),
       ),
