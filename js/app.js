@@ -854,6 +854,28 @@ function viewSettings() {
     ...section(
       null,
       group(
+        cell("About", {
+          cls: "center",
+          onclick: () => {
+            window.open("./about", "_blank", "noopener,noreferrer");
+          },
+        }),
+      ),
+    ),
+    ...section(
+      null,
+      group(
+        cell("Install Offline", {
+          cls: "act center",
+          onclick: () => {
+            installGoTime();
+          },
+        }),
+      ),
+    ),
+    ...section(
+      null,
+      group(
         cell("Erase all data", {
           cls: "danger center",
           onclick: async () => {
@@ -869,28 +891,6 @@ function viewSettings() {
               theme();
               render();
             }
-          },
-        }),
-      ),
-    ),
-    ...section(
-      null,
-      group(
-        cell("About", {
-          cls: "act center",
-          onclick: () => {
-            window.open("./about", "_blank", "noopener,noreferrer");
-          },
-        }),
-      ),
-    ),
-    ...section(
-      null,
-      group(
-        cell("Install Offline", {
-          cls: "center",
-          onclick: () => {
-            installGoTime();
           },
         }),
       ),
